@@ -1,0 +1,384 @@
+/* ===========================
+   GLOBAL STYLES & RESET
+=========================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: #ffffff;
+    color: #333333;
+    line-height: 1.6;
+}
+
+/* ===========================
+   REUSABLE COMPONENTS
+=========================== */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section title {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: #222222;
+    position: relative;
+}
+
+.section title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background-color: #4f8ef7;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+/* ===========================
+   NAVIGATION BAR
+=========================== */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.8);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.logo {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #4f8ef7;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #4f8ef7;
+}   
+
+/* ===========================
+   HERO SECTION
+=========================== */
+.hero {  
+    min-height: 90vh;
+    display: block;
+    width: auto;
+    margin: 35px auto; 
+    text-align: center;
+    background: linear-gradient(360deg, #f5f7ff 0%, #e8f0fe 100%);
+    padding: 60px 20px;
+}
+
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+.hero-content h1 {
+    font-size: 3rem;
+    color: #222222;
+    margin: 900;
+    line-height: 1.2;
+}
+
+.highlight {
+    color: #4f8ef7;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    color: #666666;
+    margin-bottom: 35px;
+    max-width: 550px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 35px;
+    background-color: #4f8ef7;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 30px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 40px;
+}
+
+.btn:hover {
+    background-color: #3a7de0;
+    transform: translateY(-3px);
+}
+
+/* ===========================
+   ABOUT SECTION
+=========================== */
+#about {
+    padding: 90px 0;
+    background-color: #ffffff
+}
+
+.about-text p {
+    font-size: 1.1rem;
+    color: #555555;
+    margin-bottom: 15px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+/* ===========================
+   SKILLS SECTION
+=========================== */
+#skills {
+    padding: 90px 0;
+    background-color: #f9fafb;
+}   
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.skills-card {
+    background-color: #ffffff;
+    border: 2px solid #e8f0fe;
+    border-radius: 12px;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #4f8ef7;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skills-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(79, 142, 247, 0.15);
+}
+
+/* ===========================
+   CONTACT SECTION
+=========================== */
+#contact {
+    padding: 90px 0;
+    background-color: #ffffff;
+}
+
+.contact-info {
+    text-align: center;
+}
+
+.contact-info p {
+    font-size: 1.1rem;
+    color: #555555;
+    margin-bottom: 15px;
+}
+
+.contact-info a {
+    color: #4f8ef7;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+    background-color: #f1f5f9;
+    text-align: center;
+    padding: 25px;
+    font-size: 0.9rem;
+    color: #888888;
+}
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+/* ---- Tablets & Large Phones (768px and below) ---- */
+@media (max-width: 780px) {
+    
+      /* Navbar */
+      .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        text-align: center;
+        }
+      .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+       }  
+      /* Hero Section */
+      .hero-content h1 {
+        font-size: 2.2rem;
+        }
+      .hero-content p {
+        font-size: 1rem;
+        }
+      /* Section Title */ 
+      .section title {
+        font-size: 1.6rem;
+        }    
+}
+
+
+
+/* ===========================
+   RESPONSIVE DESIGN
+=========================== */
+
+/* ---- Tablets & Large Phones (768px and below) ---- */
+@media (max-width: 768px) {
+
+    /* Navbar */
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .nav-links {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    /* Hero */
+    .hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero-content p {
+        font-size: 1rem;
+    }
+
+    /* Section Title */
+    .section-title {
+        font-size: 1.6rem;
+    }
+
+    /* Skills */
+    .skills-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* About */
+    .about-text p {
+        font-size: 1rem;
+        padding: 0 10px;
+    }
+
+    /* Contact */
+    .contact-info p {
+        font-size: 1rem;
+    }
+
+}
+
+/* ---- Small Phones (480px and below) ---- */
+@media (max-width: 480px) {
+
+    /* Hero */
+    .hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .btn {
+        padding: 12px 25px;
+        font-size: 0.95rem;
+    }
+
+    /* Skills */
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Sections spacing */
+    #about, #skills, #contact {
+        padding: 60px 0;
+    }
+
+    /* Footer */
+    footer {
+        font-size: 0.8rem;
+        padding: 20px;
+    }
+
+}
+
+
+
+/* ===========================
+   FINAL POLISH
+=========================== */
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Text Selection Color */
+::selection {
+    background-color: #4f8ef7;
+    color: #ffffff;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #4f8ef7;
+    border-radius: 10px;
+}
+
+/* Section Fade-in Animation */
+section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+
+section.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
